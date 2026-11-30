@@ -143,13 +143,15 @@ export const company = {
   supplyCountries: [
     { code: 'IN', name: 'India', region: 'Manufacturing base' },
     { code: 'AE', name: 'United Arab Emirates', region: 'Gulf' },
-    { code: 'SA', name: 'Saudi Arabia', region: 'Gulf' },
     { code: 'QA', name: 'Qatar', region: 'Gulf' },
     { code: 'OM', name: 'Oman', region: 'Gulf' },
     { code: 'KW', name: 'Kuwait', region: 'Gulf' },
     { code: 'BH', name: 'Bahrain', region: 'Gulf' },
+    { code: 'NP', name: 'Nepal', region: 'South Asia' },
     { code: 'US', name: 'United States', region: 'North America' },
+    { code: 'AU', name: 'Australia', region: 'Oceania' },
     { code: 'ZA', name: 'South Africa', region: 'Africa' },
+    { code: 'UG', name: 'Uganda', region: 'Africa' },
   ],
 
   // Source: legacy certificates.html + konin-valves-pdf.pdf p4 badges

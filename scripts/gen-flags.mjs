@@ -6,7 +6,8 @@
  * <country>.svg", public domain), saved as scripts/flag-src/<CODE>.svg. They
  * are exact, down to the 50 stars and the national emblems. Every flag is
  * drawn at 3:2 so the cards line up; flags with other official proportions
- * (USA 19:10, Qatar 28:11) are fitted to it.
+ * (USA 19:10, Qatar 28:11, Australia 2:1) are fitted to it. Nepal's flag is
+ * not a rectangle, so it is drawn whole on a white field instead (`PENNANT`).
  *
  * Each flag is rasterised, then resampled through a soft diagonal ripple, with
  * the slope of the ripple turned into light and shade so the folds read as
@@ -38,17 +39,29 @@ const RADIUS = 0 // square corners: a true rectangle
 const AMP = 5 // ripple displacement inside the tile, in pixels
 const PAD = 6 // the flag is drawn slightly oversize so the ripple never shows an edge
 
+/** Flags that are not rectangles (Nepal's double pennant) and must not be stretched. */
+const PENNANT = new Set(['NP'])
+
 const clamp = (v) => (v < 0 ? 0 : v > 255 ? 255 : v)
 
 async function render(code) {
   const file = path.join(SRC, `${code}.svg`)
   if (!fs.existsSync(file)) throw new Error(`Missing ${file}: save the flag SVG from Wikimedia Commons first`)
   const NW = FW + PAD * 2, NH = FH + PAD * 2
-  const { data: src } = await sharp(fs.readFileSync(file), { density: 300 })
-    .resize(NW, NH, { fit: 'fill' })
-    .removeAlpha()
-    .raw()
-    .toBuffer({ resolveWithObject: true })
+  let img = sharp(fs.readFileSync(file), { density: 300 })
+  if (PENNANT.has(code)) {
+    // Not a rectangle: drawn whole and undistorted, centred on a white field,
+    // with enough margin that the ripple never reaches its points.
+    const h = Math.round(FH * 0.84)
+    const flag = await img.resize({ height: h, fit: 'inside' }).png().toBuffer()
+    img = sharp({ create: { width: NW, height: NH, channels: 3, background: '#ffffff' } })
+      .composite([{ input: flag, gravity: 'centre' }])
+      .png()
+    img = sharp(await img.toBuffer())
+  } else {
+    img = img.resize(NW, NH, { fit: 'fill' })
+  }
+  const { data: src } = await img.removeAlpha().raw().toBuffer({ resolveWithObject: true })
 
   const out = Buffer.alloc(FW * FH * 4)
   const pick = (x, y, c) => {

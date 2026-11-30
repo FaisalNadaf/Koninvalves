@@ -42,7 +42,7 @@ export default function GlobalReach() {
         <Reveal delay={0.15}>
           <p className="mx-auto mt-5 max-w-2xl text-[15px] leading-relaxed text-white/75 sm:text-[16px]">
             KONIN valves, control panels and water solutions are supplied across India and to
-            plants in the Gulf, North America and Africa.
+            plants in the Gulf, South Asia, North America, Australia and Africa.
           </p>
         </Reveal>
       </div>

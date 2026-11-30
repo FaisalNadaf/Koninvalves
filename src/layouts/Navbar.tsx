@@ -4,6 +4,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { ArrowUpRight, Mail, Menu, Phone, Plus, X } from 'lucide-react'
 import { categories, productsByCategory } from '../data/categories'
 import { company } from '../data/company'
+import { valveSelection } from '../data/valveSelection'
 import { Img } from '../components/ui'
 import { EASE } from '../lib/motion'
 
@@ -27,6 +28,21 @@ const NAV = [
    click away.
    ================================================================ */
 
+/**
+ * The Products dropdown lists the three categories and then the valve selection
+ * consultation, which is a service rather than a catalogue and so is not part
+ * of `categories`.
+ */
+const MENU_LINKS = [
+  ...categories.map((c) => ({ key: c.key, to: c.path, name: c.name, tagline: c.tagline })),
+  {
+    key: 'valve-selection',
+    to: valveSelection.path,
+    name: valveSelection.navName,
+    tagline: valveSelection.tagline,
+  },
+]
+
 function ProductsMenu({ onClose }: { onClose: () => void }) {
   const reduce = useReducedMotion()
 
@@ -43,10 +59,10 @@ function ProductsMenu({ onClose }: { onClose: () => void }) {
       className="absolute top-full left-1/2 z-50 hidden pt-3 xl:block"
     >
       <div className="w-72 overflow-hidden rounded-2xl border border-steel-150 bg-white p-2 shadow-e4">
-        {categories.map((cat) => (
+        {MENU_LINKS.map((cat) => (
           <Link
             key={cat.key}
-            to={cat.path}
+            to={cat.to}
             onClick={onClose}
             className="group/item flex items-center justify-between gap-3 rounded-xl px-3.5 py-3 transition-colors duration-200 hover:bg-brand-50"
           >
@@ -197,6 +213,23 @@ function MobileNav({ onClose }: { onClose: () => void }) {
                 </li>
               )
             })}
+            <li>
+              <Link
+                to={valveSelection.path}
+                onClick={onClose}
+                className="flex items-center justify-between gap-3 rounded-2xl border border-steel-150 bg-steel-50 px-4 py-3.5 transition-colors hover:border-brand-200 hover:bg-brand-50"
+              >
+                <span className="min-w-0">
+                  <span className="block font-display text-lg font-bold text-ink-900">
+                    {valveSelection.navName}
+                  </span>
+                  <span className="mono-label mt-1 block truncate text-steel-400">
+                    {valveSelection.tagline}
+                  </span>
+                </span>
+                <ArrowUpRight className="size-4 shrink-0 text-brand-600" aria-hidden="true" />
+              </Link>
+            </li>
           </ul>
         </div>
 

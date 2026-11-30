@@ -24,6 +24,10 @@ export const routes: RouteRecord[] = [
         lazy: () => import('./pages/Products').then((m) => ({ Component: m.default })),
       },
       {
+        path: 'products/valve-selection',
+        lazy: () => import('./pages/ValveSelection').then((m) => ({ Component: m.default })),
+      },
+      {
         path: 'products/:category',
         lazy: () => import('./pages/Category').then((m) => ({ Component: m.default })),
         getStaticPaths: () => categories.map((c) => `/products/${c.key}`),

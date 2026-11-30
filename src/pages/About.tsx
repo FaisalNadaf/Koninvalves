@@ -36,6 +36,7 @@ import {
 import { TiltCard } from '../components/ui/TiltCard'
 import { PremiumProductCard } from '../components/products/PremiumProductCard'
 import { Counter, ImageReveal } from '../components/fx'
+import VideoPlayer from '../components/VideoPlayer'
 import { EASE, LineReveal, Reveal, rowDirection, Stagger, StaggerItem } from '../lib/motion'
 import { automationDivision, company } from '../data/company'
 import { valves } from '../data/valves'
@@ -201,21 +202,21 @@ export default function About() {
             </div>
 
             <div className="lg:col-span-5">
-              <TiltCard max={6} lift={6}>
-                <ImageReveal
-                  direction="left"
-                  className="relative rounded-3xl border border-steel-150 bg-white shadow-e4"
-                >
-                  <Img
-                    src="/img/company/about.webp"
-                    alt="The KONIN Valves product range: butterfly, gate, ball, globe and check valves"
-                    sizes="(max-width: 1024px) 92vw, 38vw"
-                    className="aspect-4/3 w-full object-cover transition-transform duration-1100 ease-out-expo group-hover:scale-105"
-                  />
-                  <CornerTicks />
-                  <span aria-hidden="true" className="sheen" />
-                </ImageReveal>
-              </TiltCard>
+              {/* The company film, shown whole at its own shape. A slide-in
+                  rather than ImageReveal, whose zoom-in entrance crops the
+                  picture while it plays; no hover zoom and no sheen either. */}
+              <Reveal direction="from-right">
+                <TiltCard max={4} lift={6} radius="rounded-3xl">
+                  <div className="relative overflow-hidden rounded-3xl border border-steel-150 bg-white shadow-e4">
+                    <VideoPlayer
+                      src="/video/konin-butterfly-valves.mp4"
+                      poster="/video/konin-butterfly-valves-poster.webp"
+                      label="KONIN Valves film: double flanged butterfly valves with gear operators"
+                    />
+                    <CornerTicks />
+                  </div>
+                </TiltCard>
+              </Reveal>
             </div>
           </div>
 

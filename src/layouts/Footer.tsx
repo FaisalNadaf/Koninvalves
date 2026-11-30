@@ -3,6 +3,7 @@ import { ArrowUpRight, FileText, Mail, MapPin, Phone } from 'lucide-react'
 
 import { company } from '../data/company'
 import { categories } from '../data/categories'
+import { valveSelection } from '../data/valveSelection'
 import { Img, GridBackdrop } from '../components/ui'
 import { Reveal, Stagger, StaggerItem } from '../lib/motion'
 
@@ -137,7 +138,15 @@ export default function Footer() {
             <Card className="h-full">
               <CardTitle>Products &amp; Solutions</CardTitle>
               <ul className="mt-5 space-y-2">
-                {categories.map((cat) => (
+                {[
+                  ...categories.map((c) => ({ key: c.key, path: c.path, name: c.name, tagline: c.tagline })),
+                  {
+                    key: 'valve-selection',
+                    path: valveSelection.path,
+                    name: valveSelection.navName,
+                    tagline: valveSelection.tagline,
+                  },
+                ].map((cat) => (
                   <li key={cat.key}>
                     <Link
                       to={cat.path}

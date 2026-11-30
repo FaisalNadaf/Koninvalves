@@ -42,6 +42,7 @@ const pages = [
   ['/products/valves', 'monthly', '0.9'],
   ['/products/automation-solutions', 'monthly', '0.9'],
   ['/products/water-treatment-solutions', 'monthly', '0.9'],
+  ['/products/valve-selection', 'yearly', '0.8'],
   ['/industries', 'yearly', '0.7'],
   ['/quality', 'yearly', '0.7'],
   ['/clientele', 'yearly', '0.7'],

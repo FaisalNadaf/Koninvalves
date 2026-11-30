@@ -3,6 +3,7 @@ import { categories } from '../data/categories'
 import Hero from '../sections/home/Hero'
 import CapabilityPanels from '../sections/home/CapabilityPanels'
 import OneRoof from '../sections/home/OneRoof'
+import ValveAutomationFilms from '../sections/home/ValveAutomationFilms'
 import IndustriesReveal from '../sections/home/IndustriesReveal'
 import GlobalReach from '../sections/home/GlobalReach'
 import TrustBand from '../sections/home/TrustBand'
@@ -38,6 +39,7 @@ export default function Home() {
       <Hero />
       <OneRoof />
       <CapabilityPanels />
+      <ValveAutomationFilms />
       <IndustriesReveal />
       <GlobalReach />
       <TrustBand />

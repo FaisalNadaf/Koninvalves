@@ -7,8 +7,27 @@ import { TiltCard, Layer } from '../components/ui/TiltCard'
 import { ImageReveal } from '../components/fx'
 import { Reveal, rowDirection, Stagger, StaggerItem } from '../lib/motion'
 import { categories, productsByCategory } from '../data/categories'
-import type { Category } from '../data/types'
+import type { Category, CategoryKey } from '../data/types'
 import CtaBand from '../sections/CtaBand'
+
+/**
+ * A chapter photograph that replaces the category's card image on this page.
+ *
+ * Valves leads with the factory-floor shot of four KONIN knife gate valves in
+ * front of the KONIN display board. It is a scene, not a cut-out, so it is
+ * shown at its own proportions (6:5): the 3:2 well the cut-outs use would crop
+ * the board or the valve feet. The source was trimmed top and bottom only,
+ * where it was empty ceiling and floor.
+ *
+ * Kept to this page: the home page panels use a fixed-height well that would
+ * crop a picture of this shape.
+ */
+const SHOWCASE: Partial<Record<CategoryKey, { src: string; alt: string }>> = {
+  valves: {
+    src: '/img/company/valves-knife-gate-showcase.webp',
+    alt: 'Four KONIN stainless steel knife gate valves on the factory floor in front of the KONIN Valves display board',
+  },
+}
 
 const TRAIL = [
   { name: 'Home', path: '/' },
@@ -126,6 +145,7 @@ export default function Products() {
           {categories.map((cat, i) => {
             const flip = i % 2 === 1
             const cut = cutoutFor(cat.cardImage.src)
+            const showcase = SHOWCASE[cat.key]
             const products = productsByCategory[cat.key]
 
             // How many products actually sit under each sub-family name. A name
@@ -149,7 +169,14 @@ export default function Products() {
                             close to 400 px in a 5-column well, which put the
                             chapter over its screenful before the sub-families
                             were counted. */}
-                        {cut ? (
+                        {showcase ? (
+                          <Img
+                            src={showcase.src}
+                            alt={showcase.alt}
+                            sizes="(max-width: 1024px) 92vw, 40vw"
+                            className="block h-auto w-full"
+                          />
+                        ) : cut ? (
                           <span className="product-stage flex aspect-3/2 items-center justify-center p-10">
                             <Img
                               src={cut}

@@ -1112,7 +1112,7 @@ export const valves: Product[] = [
     ],
     image: {
       src: '/img/products/strainer.webp',
-      alt: 'KONIN Y type and flanged pipeline strainers in stainless steel',
+      alt: 'KONIN flanged Y type pipeline strainer with a blue coated cast body',
     },
     quickFacts: [
       { label: 'Size range', value: '15 mm – 600 mm' },

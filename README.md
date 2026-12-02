@@ -28,7 +28,7 @@ npm run lint
 ## Where the content comes from
 
 Every product name, specification, material, standard, address and phone number
-on this site is transcribed from one of six KONIN sources. **Nothing is
+on this site is transcribed from one of seven KONIN sources. **Nothing is
 invented.** If you add content, keep to the same rule and note the source.
 
 | Source | Used for |
@@ -39,6 +39,7 @@ invented.** If you add content, keep to the same rule and note the source.
 | Legacy `koninvalve.com` product pages | Per-valve engineering tables (sizes by class, design/testing standards, materials), salient features |
 | `KONIN VALVES AND AUTOMATION SOLUTIONS.pdf` | Automation division text, the 11 panel types, PLC brands and bus systems, services |
 | `Solution_Guide_Water KONIN.pdf` | The 11 water industry solutions and their descriptions |
+| `LOGO (1).docx` (logos only) | Client logos 32–41 on the Clientele page |
 
 The data layer lives in `src/data/` and is the single source of truth:
 

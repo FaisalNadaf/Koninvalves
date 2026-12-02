@@ -11,7 +11,8 @@ const TRAIL = [
 ]
 
 /**
- * The client marks carried over from the legacy koninvalve.com site.
+ * The client marks: 01-31 carried over from the legacy koninvalve.com site,
+ * 32-41 supplied by KONIN in "LOGO (1).docx", in document order.
  *
  * They are the evidence this page exists to show, so they are presented at full
  * colour and full size. Each <img> is decorative and the grid carries the
@@ -20,7 +21,7 @@ const TRAIL = [
  * commercial relationship.
  */
 const CLIENT_LOGOS = Array.from(
-  { length: 31 },
+  { length: 41 },
   (_, i) => `/img/clients/${String(i + 1).padStart(2, '0')}.webp`
 )
 

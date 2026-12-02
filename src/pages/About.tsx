@@ -370,8 +370,8 @@ export default function About() {
                     className="relative rounded-3xl border border-steel-150 bg-white shadow-e3"
                   >
                     <Img
-                      src="/img/automation/programmable-logic-controller.webp"
-                      alt="Inside a KONIN PLC control panel: controller modules, terminals and protection devices"
+                      src="/img/automation/plc-control-cabinet.webp"
+                      alt="PLC control cabinet with CPU, I/O modules, power supplies and terminal blocks"
                       sizes="(max-width: 1024px) 92vw, 36vw"
                       className="aspect-4/3 w-full object-cover transition-transform duration-1100 ease-out-expo group-hover:scale-105"
                     />

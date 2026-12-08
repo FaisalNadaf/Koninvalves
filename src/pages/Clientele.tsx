@@ -30,7 +30,7 @@ export default function Clientele() {
     <>
       <Seo
         title="Clientele: Companies Supplied by KONIN Valves"
-        description={`KONIN Valves supplies ${CLIENT_LOGOS.length} companies across water treatment, oil & gas, refineries, chemical, power, steel and process industries throughout India.`}
+        description="KONIN Valves supplies leading companies across water treatment, oil & gas, refineries, chemical, power, steel and process industries throughout India."
         path="/clientele"
         image="/img/company/plant-2.webp"
         schema={[breadcrumbSchema(TRAIL)]}
@@ -39,7 +39,7 @@ export default function Clientele() {
       <PageHero
         eyebrow="Clientele"
         title="The plants that run on KONIN"
-        lead={`${CLIENT_LOGOS.length} companies across water, energy, process and heavy industry specify KONIN valves and control systems.`}
+        lead="Leading names in water, energy, process and heavy industry rely on KONIN valves and control systems."
         image="/img/heroes/clientele-refinery-coast.webp"
         imageAlt=""
       />
@@ -106,7 +106,7 @@ export default function Clientele() {
           </Stagger>
 
           <p className="sr-only">
-            Logos of {CLIENT_LOGOS.length} companies supplied by KONIN Valves.
+            Logos of companies supplied by KONIN Valves.
           </p>
         </div>
       </section>

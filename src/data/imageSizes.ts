@@ -108,6 +108,7 @@ export const imageSizes: Record<string, [number, number]> = {
   '/img/company/cert-iec.webp': [500, 778],
   '/img/company/cert-iso.webp': [500, 778],
   '/img/company/cert-udyam.webp': [500, 778],
+  '/img/company/industrial-valve-solutions.webp': [1672, 941],
   '/img/company/industries-band.webp': [1600, 1600],
   '/img/company/plant-1.webp': [1920, 800],
   '/img/company/plant-2.webp': [1920, 800],

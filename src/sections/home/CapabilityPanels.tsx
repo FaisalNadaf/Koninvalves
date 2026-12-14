@@ -10,6 +10,9 @@ import { LineReveal, Reveal, rowDirection, Stagger, StaggerItem } from '../../li
  * The picture a panel leads with, where the category's own card image is not
  * the right one for a full-bleed well.
  *
+ * Valves leads with the KONIN range banner. It carries the logo and copy right
+ * up to its edges, so it only works uncropped — which is why the wells are 16:9.
+ *
  * Every KONIN control-panel photograph is a studio shot cut out on black, which
  * drops a black slab between two light cards. The engineering team at work is
  * the one automation image that is a lit scene, and it is the better picture
@@ -23,6 +26,10 @@ import { LineReveal, Reveal, rowDirection, Stagger, StaggerItem } from '../../li
  * the crop.
  */
 const VISUALS: Partial<Record<CategoryKey, { src: string; alt: string }>> = {
+  valves: {
+    src: '/img/company/industrial-valve-solutions.webp',
+    alt: 'KONIN Valves range: ball, needle, air, control, butterfly and gate valves in front of a water treatment plant',
+  },
   'automation-solutions': {
     src: '/img/automation/panel-engineering-team.webp',
     alt: 'The KONIN engineering team building an electrical control panel',
@@ -70,8 +77,8 @@ export default function CapabilityPanels() {
         >
           {categories.map((cat, i) => {
             const count = productsByCategory[cat.key].length
-            const cut = cutoutFor(cat.cardImage.src)
             const visual = VISUALS[cat.key]
+            const cut = visual ? null : cutoutFor(cat.cardImage.src)
 
             return (
               <StaggerItem
@@ -92,10 +99,16 @@ export default function CapabilityPanels() {
                     />
 
                     {/* ---- Visual ----
-                        One fixed height for all three wells: the source images
+                        One fixed shape for all three wells: the source images
                         have different aspect ratios, so anything driven by the
-                        picture itself would step the row. */}
-                    <div className="relative h-64 shrink-0 overflow-hidden lg:h-72">
+                        picture itself would step the row. The third card spans
+                        both columns on tablets, where 16:9 would tower over the
+                        pair above it, so there it takes a fixed height. */}
+                    <div
+                      className={`relative aspect-video shrink-0 overflow-hidden ${
+                        i === 2 ? 'md:max-lg:aspect-auto md:max-lg:h-64' : ''
+                      }`}
+                    >
                       {cut ? (
                         <span className="product-stage absolute inset-0 flex items-center justify-center p-8">
                           <Img

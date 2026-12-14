@@ -13,7 +13,6 @@ const NAV = [
   { label: 'Industries', to: '/industries' },
   { label: 'Quality', to: '/quality' },
   { label: 'About', to: '/about' },
-  { label: 'Clientele', to: '/clientele' },
   { label: 'Gallery', to: '/gallery' },
   { label: 'Contact', to: '/contact' },
 ]

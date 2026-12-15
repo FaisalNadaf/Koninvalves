@@ -49,9 +49,6 @@ export const galleryHidden: ReadonlySet<string> = new Set([
   '/img/products/knife-edge-valve.webp',
   // Needle valves
   '/img/gallery/high-pressure-needle-valve.webp',
-  // Actuated valves
-  '/img/products/automated-butterfly-valve-2.webp',
-  '/img/gallery/triple-butterfly-valve.webp',
 ])
 
 export const galleryPhotos: GalleryPhoto[] = [

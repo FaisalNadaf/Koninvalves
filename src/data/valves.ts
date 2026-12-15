@@ -1116,8 +1116,8 @@ export const valves: Product[] = [
       'The actuation range covers lever and gear operation through to pneumatic actuators with solenoid valves, positioners, MOR and air filter regulator sets, and electric actuators for remote and SCADA-linked control.',
     ],
     image: {
-      src: '/img/products/automated-butterfly-valve-2.webp',
-      alt: 'KONIN butterfly valve fitted with a pneumatic rack and pinion actuator',
+      src: '/img/gallery/pneumatic-actuated-butterfly-valve-konin.webp',
+      alt: 'KONIN wafer butterfly valve fitted with a KONIN pneumatic rotary actuator and limit switch box',
     },
     gallery: [
       {
@@ -1131,10 +1131,6 @@ export const valves: Product[] = [
       {
         src: '/img/products/controlled-ball-valve.webp',
         alt: 'Controlled ball valve with pneumatic actuator and positioner',
-      },
-      {
-        src: '/img/gallery/triple-butterfly-valve.webp',
-        alt: 'Triple offset butterfly valve with actuator',
       },
     ],
     quickFacts: [

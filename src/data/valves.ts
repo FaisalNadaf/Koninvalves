@@ -51,16 +51,6 @@ export const valves: Product[] = [
       src: '/img/products/single-piece-ball-valve-konin.webp',
       alt: 'KONIN 1 (single) piece ball valve with female screwed ends and red KONIN lever handle',
     },
-    gallery: [
-      {
-        src: '/img/products/1-single-piece-ball-valves.webp',
-        alt: 'KONIN 1 (single) piece stainless steel ball valve with lever handle and screwed ends',
-      },
-      {
-        src: '/img/gallery/single-piece-ball-valve.webp',
-        alt: 'Single piece ball valve body showing screwed end connection',
-      },
-    ],
     quickFacts: [
       { label: 'Size range', value: '15 mm (½") – 50 mm (2")' },
       { label: 'Pressure rating', value: 'Class 800' },
@@ -630,10 +620,6 @@ export const valves: Product[] = [
     },
     gallery: [
       {
-        src: '/img/products/butterfly-valve.webp',
-        alt: 'KONIN wafer type butterfly valve with lever handle and resilient seat',
-      },
-      {
         src: '/img/gallery/butterfly-valve-with-actuator.webp',
         alt: 'KONIN wafer butterfly valve fitted with a pneumatic actuator',
       },
@@ -837,11 +823,6 @@ export const valves: Product[] = [
         src: '/img/products/knife-edge-valve.webp',
         alt: 'KONIN knife edge gate valve with handwheel and wafer body',
       },
-      {
-        src: '/img/products/knife-edge-gate-valve.webp',
-        alt: 'Knife edge gate valve with pneumatic cylinder actuator',
-      },
-      { src: '/img/gallery/pulp-valve.webp', alt: 'Pulp valve for paper industry service' },
     ],
     quickFacts: [
       { label: 'Size range', value: '50 mm (2") – 800 mm (32")' },
@@ -1023,14 +1004,6 @@ export const valves: Product[] = [
     },
     gallery: [
       {
-        src: '/img/products/high-pressure-needle-valves.webp',
-        alt: 'KONIN high pressure needle valve with T-bar handle',
-      },
-      {
-        src: '/img/products/high-pressure-needle-valves1.webp',
-        alt: 'High pressure needle valve body detail',
-      },
-      {
         src: '/img/gallery/high-pressure-needle-valve.webp',
         alt: 'High pressure needle valve assembly',
       },
@@ -1148,10 +1121,6 @@ export const valves: Product[] = [
     },
     gallery: [
       {
-        src: '/img/gallery/pneumatic-actuated-butterfly-valve-konin.webp',
-        alt: 'KONIN wafer butterfly valve fitted with a KONIN pneumatic rotary actuator and limit switch box',
-      },
-      {
         src: '/img/gallery/pneumatic-actuated-ball-valve-konin.webp',
         alt: 'KONIN flanged ball valve fitted with a pneumatic actuator and limit switch box',
       },
@@ -1166,10 +1135,6 @@ export const valves: Product[] = [
       {
         src: '/img/gallery/triple-butterfly-valve.webp',
         alt: 'Triple offset butterfly valve with actuator',
-      },
-      {
-        src: '/img/gallery/automated-butterfly-valve.webp',
-        alt: 'Automated butterfly valve assembly',
       },
     ],
     quickFacts: [

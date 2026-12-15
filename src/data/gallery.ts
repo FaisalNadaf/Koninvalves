@@ -32,8 +32,6 @@ export type GalleryPhoto = ProductImage & {
  */
 export const galleryHidden: ReadonlySet<string> = new Set([
   // Ball valves
-  '/img/products/1-single-piece-ball-valves.webp',
-  '/img/gallery/single-piece-ball-valve.webp',
   '/img/products/cast-steel-two-piece-cs-2-piece-ball-valves.webp',
   '/img/products/ball-valve.webp',
   '/img/gallery/three-piece-ball-valve.webp',
@@ -45,21 +43,15 @@ export const galleryHidden: ReadonlySet<string> = new Set([
   '/img/gallery/check-valve.webp',
   '/img/gallery/non-return-valve.webp',
   // Butterfly valves
-  '/img/products/butterfly-valve.webp',
   '/img/gallery/butterfly.webp',
   '/img/products/triple-butterfly-valve-2.webp',
   // Knife gate valves
   '/img/products/knife-edge-valve.webp',
-  '/img/products/knife-edge-gate-valve.webp',
-  '/img/gallery/pulp-valve.webp',
   // Needle valves
-  '/img/products/high-pressure-needle-valves.webp',
-  '/img/products/high-pressure-needle-valves1.webp',
   '/img/gallery/high-pressure-needle-valve.webp',
   // Actuated valves
   '/img/products/automated-butterfly-valve-2.webp',
   '/img/gallery/triple-butterfly-valve.webp',
-  '/img/gallery/automated-butterfly-valve.webp',
 ])
 
 export const galleryPhotos: GalleryPhoto[] = [

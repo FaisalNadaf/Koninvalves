@@ -96,14 +96,6 @@ export const valves: Product[] = [
       src: '/img/products/two-piece-ball-valve-flanged-konin.webp',
       alt: 'KONIN two piece ball valve with flanged ends, CF8 body, PTFE seat and Class 150 nameplate',
     },
-    gallery: [
-      {
-        src: '/img/products/cast-steel-two-piece-cs-2-piece-ball-valves.webp',
-        alt: 'KONIN cast steel two piece ball valve with flanged ends and lever operation',
-      },
-      { src: '/img/gallery/high-pressure-ball-valve.webp', alt: 'High pressure ball valve assembly' },
-      { src: '/img/products/ball-valve.webp', alt: 'Stainless steel ball valve close-up' },
-    ],
     quickFacts: [
       { label: 'Size range', value: '15 mm (½") – 300 mm (12")' },
       { label: 'Pressure rating', value: 'Class 150 – 1500' },
@@ -144,14 +136,6 @@ export const valves: Product[] = [
       src: '/img/products/three-piece-ball-valve-screwed-konin.webp',
       alt: 'KONIN three piece CF8 ball valve with screwed ends and red KONIN lever handle',
     },
-    gallery: [
-      {
-        src: '/img/products/forged-3-three-piece-ball-valves1.webp',
-        alt: 'KONIN forged three piece stainless steel ball valve with lever handle',
-      },
-      { src: '/img/gallery/three-piece-ball-valve.webp', alt: 'Three piece ball valve body assembly' },
-      { src: '/img/products/forged-ball-valve.webp', alt: 'Forged ball valve with flanged connection' },
-    ],
     quickFacts: [
       { label: 'Size range', value: '15 mm (½") – 50 mm (2")' },
       { label: 'Pressure rating', value: 'Class 600 & 800' },
@@ -197,12 +181,6 @@ export const valves: Product[] = [
       src: '/img/products/flanged-butt-weld-trunnion-ball-valves.webp',
       alt: 'KONIN trunnion mounted ball valve with flanged ends and gear operator',
     },
-    gallery: [
-      {
-        src: '/img/products/flanged-butt-weld-trunnion-ball-valves1.webp',
-        alt: 'Trunnion ball valve in stainless steel with flanged end connections',
-      },
-    ],
     quickFacts: [
       { label: 'Size range', value: '50 mm (2") – 750 mm (30")' },
       { label: 'Pressure rating', value: 'Class 150 – 1500' },
@@ -250,19 +228,6 @@ export const valves: Product[] = [
       src: '/img/products/cast-gate-valve-flanged-konin.webp',
       alt: 'KONIN cast steel gate valve with flanged ends and handwheel, body marked 6, 150 and WCB',
     },
-    gallery: [
-      {
-        src: '/img/products/cast-gate-valves.webp',
-        alt: 'KONIN cast steel gate valve in a silver finish with flanged ends and blue handwheel',
-      },
-      { src: '/img/gallery/gate-valve.webp', alt: 'Cast gate valve with rising spindle and handwheel' },
-      { src: '/img/gallery/8-gtv-4.webp', alt: '8 inch KONIN gate valve' },
-      {
-        src: '/img/gallery/gun-metal-gate-valves.webp',
-        alt: 'Gun metal gate valve',
-        caption: 'Gun Metal Gate Valve',
-      },
-    ],
     quickFacts: [
       { label: 'Size range', value: '15 mm (½") – 900 mm (36")' },
       { label: 'Pressure rating', value: 'Class 150 & 300' },
@@ -354,14 +319,6 @@ export const valves: Product[] = [
       src: '/img/products/cast-globe-valve-flanged-konin.webp',
       alt: 'KONIN cast steel globe valve with flanged ends and handwheel, body marked 6, 150 and WCB with a flow arrow',
     },
-    gallery: [
-      {
-        src: '/img/products/cast-globe-valves.webp',
-        alt: 'KONIN cast steel globe valve in a silver finish with flanged ends and handwheel',
-      },
-      { src: '/img/gallery/ibr-globe-valve.webp', alt: 'IBR globe valve' },
-      { src: '/img/gallery/15nb-20nb-ibr-globe-valve.webp', alt: '15NB and 20NB IBR globe valves' },
-    ],
     quickFacts: [
       { label: 'Size range', value: '15 mm (½") – 350 mm (14")' },
       { label: 'Pressure rating', value: 'Class 150 · 300 · 600' },
@@ -447,23 +404,9 @@ export const valves: Product[] = [
       'Body and cover materials cover WCB, WC6, LCB, CF8, CF8M, CF3M and CN7M for general, low-temperature and corrosive service.',
     ],
     image: {
-      src: '/img/products/cast-check-valves.webp',
-      alt: 'KONIN cast steel swing check valve with flanged ends',
+      src: '/img/gallery/swing-check-valve-flanged-konin.webp',
+      alt: 'KONIN cast swing check valve with flanged ends and bolted cover, body marked 24, 150, WCB and 600 MM',
     },
-    gallery: [
-      {
-        src: '/img/gallery/swing-check-valve-flanged-konin.webp',
-        alt: 'KONIN cast swing check valve with flanged ends and bolted cover, body marked 24, 150, WCB and 600 MM',
-      },
-      {
-        src: '/img/gallery/check-valve.webp',
-        alt: 'KONIN cast swing check valve with flanged ends',
-      },
-      {
-        src: '/img/gallery/non-return-valve.webp',
-        alt: 'Pair of KONIN non-return check valve discs',
-      },
-    ],
     quickFacts: [
       { label: 'Size range', value: '15 mm (½") – 600 mm (24")' },
       { label: 'Pressure rating', value: 'Class 150 · 300 · 600' },
@@ -618,20 +561,6 @@ export const valves: Product[] = [
       src: '/img/products/wafer-butterfly-valve-lever-konin.webp',
       alt: 'KONIN wafer type butterfly valve with lever handle and resilient seat, disc marked DN 100 CF 8',
     },
-    gallery: [
-      {
-        src: '/img/gallery/butterfly-valve-with-actuator.webp',
-        alt: 'KONIN wafer butterfly valve fitted with a pneumatic actuator',
-      },
-      {
-        src: '/img/gallery/butterfly.webp',
-        alt: 'Batch of KONIN wafer butterfly valves ready for dispatch',
-      },
-      {
-        src: '/img/gallery/sanitary-butterfly-valve-2.webp',
-        alt: 'Stainless steel sanitary butterfly valve with lever operation',
-      },
-    ],
     quickFacts: [
       { label: 'Size range', value: '50 mm (2") – 800 mm (32")' },
       { label: 'Pressure rating', value: 'PN6 · PN10 · PN16' },
@@ -700,16 +629,6 @@ export const valves: Product[] = [
       src: '/img/products/double-flanged-butterfly-valve-gear-konin.webp',
       alt: 'KONIN double flanged butterfly valve with gear operator, handwheel and lifting eyes',
     },
-    gallery: [
-      {
-        src: '/img/gallery/butterfly-valve.webp',
-        alt: 'Large double flanged butterfly valve fitted with an electric actuator',
-      },
-      {
-        src: '/img/products/triple-butterfly-valve-2.webp',
-        alt: 'Double flanged butterfly valve with gear operator and handwheel',
-      },
-    ],
     quickFacts: [
       { label: 'Size range', value: '100 mm – 1800 mm' },
       { label: 'Pressure rating', value: '#150 · PN10 – PN25' },
@@ -757,14 +676,6 @@ export const valves: Product[] = [
       alt: 'KONIN fabricated steel double offset butterfly valve',
     },
     gallery: [
-      {
-        src: '/img/products/double-offset-butterfly-valves1.webp',
-        alt: 'Double offset butterfly valve body',
-      },
-      {
-        src: '/img/products/double-offset-butterfly-valves2.webp',
-        alt: 'Double offset butterfly valve disc detail',
-      },
       {
         src: '/img/products/double-offset-butterfly-valves3.webp',
         alt: 'Double offset butterfly valve with gear operator',
@@ -818,12 +729,6 @@ export const valves: Product[] = [
       src: '/img/products/knife-gate-valve-lugged-konin.webp',
       alt: 'KONIN lugged knife edge gate valve with red handwheel, gate closed across the bore',
     },
-    gallery: [
-      {
-        src: '/img/products/knife-edge-valve.webp',
-        alt: 'KONIN knife edge gate valve with handwheel and wafer body',
-      },
-    ],
     quickFacts: [
       { label: 'Size range', value: '50 mm (2") – 800 mm (32")' },
       { label: 'Pressure rating', value: 'Class 150 · PN 10' },
@@ -1003,10 +908,6 @@ export const valves: Product[] = [
       alt: 'KONIN SS 304 needle valve with ½" NPT female ends, 3000 PSI marking and T-bar handle',
     },
     gallery: [
-      {
-        src: '/img/gallery/high-pressure-needle-valve.webp',
-        alt: 'High pressure needle valve assembly',
-      },
       {
         src: '/img/gallery/needle-valves-batch-konin.webp',
         alt: 'Rows of KONIN needle valves with T-bar handles, each body carrying a KONIN label',

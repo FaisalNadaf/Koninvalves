@@ -31,24 +31,8 @@ export type GalleryPhoto = ProductImage & {
  * near-duplicates of the catalogue photograph it already shows.
  */
 export const galleryHidden: ReadonlySet<string> = new Set([
-  // Ball valves
-  '/img/products/cast-steel-two-piece-cs-2-piece-ball-valves.webp',
-  '/img/products/ball-valve.webp',
-  '/img/gallery/three-piece-ball-valve.webp',
-  '/img/products/forged-ball-valve.webp',
   // Gate, globe and check valves
-  '/img/products/cast-gate-valves.webp',
-  '/img/gallery/gate-valve.webp',
   '/img/products/globe-valves1.webp',
-  '/img/gallery/check-valve.webp',
-  '/img/gallery/non-return-valve.webp',
-  // Butterfly valves
-  '/img/gallery/butterfly.webp',
-  '/img/products/triple-butterfly-valve-2.webp',
-  // Knife gate valves
-  '/img/products/knife-edge-valve.webp',
-  // Needle valves
-  '/img/gallery/high-pressure-needle-valve.webp',
 ])
 
 export const galleryPhotos: GalleryPhoto[] = [
